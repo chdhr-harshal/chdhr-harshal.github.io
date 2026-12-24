@@ -85,6 +85,29 @@
 }
 
 \section{Research Experience}
+\cventry{2027}{VLM-Derived Style Embeddings for E-commerce Recommendations}{}{}{WSDM 2027}
+{
+    Co-authors: Suraj P. Kesavan, Alexander Moore, Pat Geitner, Kailin Weng, Tigran Mehrabyan, Yuqing Pan\\
+    General-purpose item embeddings in e-commerce recommenders fail to capture subjective attributes such as
+        aesthetic style, and labeled data for such concepts is scarce.
+    We propose a training-free approach that prompts a vision-language model with a listing's image and title and
+        uses its final hidden-layer representation as a style embedding, aggregated over a user's interactions into
+        a user style representation in the same space.
+    Offline evaluation, human surveys and an online experiment show significant lifts in click-through and
+        conversion on recommended items.
+}
+
+\cventry{2027}{Improving Both Active and New Shopping Mission Engagement with Lightweight Interest Modeling}{}{}{WSDM 2027}
+{
+    Co-authors: Hao Xu, Siyun Wang, Yuqing Pan, Kailin Weng\\
+    Complex sequential ranking models are costly to serve at scale on discovery surfaces such as Etsy's HomeFeed.
+    We propose MINT, a Mission-aware Interest Network with Temporal attention, which builds on Deep Interest Network
+        with taxonomy-level multi-head interests, recency embeddings, parallel interest towers and gated active and
+        new mission tasks.
+    Deployed in production, MINT improves both overall and new mission engagement at comparable serving latency
+        and cost.
+}
+
 \cventry{2026}{Speculative Decoding for Semantic-ID-Based Generative Recommendations}{}{}{arXiv preprint}
 {
     Generative recommender systems with Semantic IDs (SIDs) typically retrieve candidates with constrained beam
